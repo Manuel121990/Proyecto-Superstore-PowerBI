@@ -1,6 +1,6 @@
 ## 📊 Dashboard de Ventas Superstore
 
-Descripción del proyecto
+## Descripción del proyecto
 
 Proyecto de análisis de ventas desarrollado con Power BI utilizando el dataset Superstore.
 El objetivo fue transformar datos sin procesar en un dashboard interactivo que permitiera analizar el rendimiento comercial desde una perspectiva ejecutiva, de producto y geográfica.
