@@ -114,4 +114,4 @@ ________________________________________
 
 Manuel121990
 
-Proyecto desarrollado como práctica de análisis de datos y visualización con Power BI.Y
+Proyecto desarrollado como práctica de análisis de datos y visualización con Power BI.
