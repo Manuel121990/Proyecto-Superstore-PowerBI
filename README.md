@@ -1,10 +1,12 @@
-📊 Dashboard de Ventas Superstore
+## 📊 Dashboard de Ventas Superstore
+
 Descripción del proyecto
+
 Proyecto de análisis de ventas desarrollado con Power BI utilizando el dataset Superstore.
 El objetivo fue transformar datos sin procesar en un dashboard interactivo que permitiera analizar el rendimiento comercial desde una perspectiva ejecutiva, de producto y geográfica.
 ________________________________________
 
-Herramientas utilizadas
+## Herramientas utilizadas
 
 •	Power BI
 
@@ -15,7 +17,7 @@ Herramientas utilizadas
 •	Excel
 ________________________________________
 
-Preparación de datos
+## Preparación de datos
 
 Durante el desarrollo se realizó:
 
@@ -30,9 +32,9 @@ Durante el desarrollo se realizó:
 •	Exportación de un archivo limpio para su consumo en Power BI.
 ________________________________________
 
-Estructura del dashboard
+## Estructura del dashboard
 
-1. Resumen Ejecutivo
+# 1. Resumen Ejecutivo
  
 Incluye:
 
@@ -56,7 +58,7 @@ Incluye:
 
 <img width="1489" height="849" alt="Resumen_Ejecutivo" src="https://github.com/user-attachments/assets/718d8c75-2602-4de4-8c3a-5ef476ea7dbf" />
 
-2. Análisis de Productos
+# 2. Análisis de Productos
 
 Incluye:
 
@@ -68,7 +70,7 @@ Incluye:
 
 <img width="1474" height="839" alt="Analisis_Productos png" src="https://github.com/user-attachments/assets/01c9d531-759b-4836-888c-c39a0da5aa68" />
 
-3. Análisis Geográfico
+# 3. Análisis Geográfico
 
 Incluye:
 
@@ -84,7 +86,7 @@ Incluye:
 
 ________________________________________
 
-Principales hallazgos
+## Principales hallazgos
 
 •	La categoría Tecnología obtuvo los mayores ingresos.
 
@@ -97,7 +99,7 @@ Principales hallazgos
 •	Existen diferencias significativas entre las subcategorías con mayor volumen de pedidos y las que generan más ingresos.
 ________________________________________
 
-Archivos incluidos
+## Archivos incluidos
 
 • Proyecto_Superstore_Portfolio_vFinal.pbix
 
